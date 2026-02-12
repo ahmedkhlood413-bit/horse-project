@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إنشاء حساب جديد</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f7f8f5;
+      color: #1f2937;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      background: #fff;
+      padding: 15px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+     display: flex;
+     align-items: center;   /* المهم دي */
+     gap: 25px;
+     font-size: 14px;
+    }
+
+
+    .login-btn {
+      background: #3cff00;
+      color: #000;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    /* ===== Main Layout ===== */
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      padding: 50px;
+    }
+
+    /* ===== Form Card ===== */
+    .form-card {
+      background: #fff;
+      width: 420px;
+      padding: 35px;
+      border-radius: 24px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    }
+
+    .form-card h2 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .form-card p {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .field {
+      margin-bottom: 15px;
+    }
+
+    .field label {
+      font-size: 13px;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .input {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 30px;
+      border: 1px solid #e5e7eb;
+      outline: none;
+    }
+
+    .hint {
+      font-size: 11px;
+      color: #6b7280;
+      margin-top: 4px;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      margin: 15px 0;
+    }
+
+    .checkbox a {
+      color: #22c55e;
+      text-decoration: none;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: #84cc16;
+      border: none;
+      padding: 14px;
+      border-radius: 30px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .divider {
+      text-align: center;
+      font-size: 12px;
+      color: #6b7280;
+      margin: 18px 0;
+    }
+
+    .social {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social button {
+      flex: 1;
+      padding: 12px;
+      border-radius: 30px;
+      border: 1px solid #e5e7eb;
+      background: #fff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .login-link {
+      text-align: center;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    .login-link a {
+      color: #22c55e;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    /* ===== Image Card ===== */
+    .image-card {
+      width: 420px;
+     height: 520px; /* نفس إحساس الصورة اللي بعتيها */
+     border-radius: 24px;
+     overflow: hidden;
+     position: relative;
+     box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+   }
+
+    .image-card img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+    }
+
+
+    .badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #fff;
+      padding: 10px 14px;
+      border-radius: 16px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #16a34a;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .image-text {
+      position: absolute;
+      bottom: 25px;
+      right: 25px;
+      left: 25px;
+      color: #fff;
+    }
+
+    .image-text span {
+      background: #22c55e;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .image-text h3 {
+      font-size: 26px;
+      margin: 0 0 10px;
+    }
+
+    .image-text p {
+      font-size: 13px;
+      line-height: 1.6;
+      color: #e5e7eb;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="nav-right">
+      <img src="logo.jpg" width="28">
+      نظام الخيل العربية
+    </div>
+
+    <div class="nav-links">
+      <a href="Home.html">الرئيسية</a>
+      <a href="auction.html">المزادات</a>
+      <a href="breeders.html">المربيين</a>
+      <a href="login.html" class="login-btn">تسجيل الدخول</a>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="container">
+
+    <!-- Form -->
+    <div class="form-card">
+      <h2>إنشاء حساب جديد</h2>
+      <p>أدخل بياناتك للبدء في رحلتك مع الخيل العربية</p>
+
+      <div class="field">
+        <label>الاسم الكامل</label>
+        <input class="input" placeholder="مثال: محمد عبدالله">
+      </div>
+
+      <div class="field">
+        <label>البريد الإلكتروني</label>
+        <input class="input" placeholder="name@example.com">
+      </div>
+
+      <div class="field">
+        <label>كلمة المرور</label>
+        <input type="password" class="input">
+        <div class="hint">يجب أن تحتوي على 8 أحرف على الأقل</div>
+      </div>
+
+      <div class="field">
+        <label>تأكيد كلمة المرور</label>
+        <input type="password" class="input">
+      </div>
+
+      <div class="checkbox">
+        <input type="checkbox">
+        أوافق على <a href="#">شروط الخدمة</a> و<a href="#">سياسة الخصوصية</a>
+      </div>
+
+      <button class="submit-btn">إنشاء الحساب ←</button>
+
+      <div class="divider">أو قم بالتسجيل عبر</div>
+
+      <div class="social">
+        <button>Apple</button>
+        <button>Google</button>
+      </div>
+
+      <div class="login-link">
+        لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="image-card">
+      <img src="https://images.unsplash.com/photo-1553284965-fa61e9ad4795">
+      <div class="badge">✔ موثوقة بنسبة 100%</div>
+
+      <div class="image-text">
+        <span>الثقة العربية</span>
+        <h3>أصالة الخيل،<br>بمستقبل رقمي.</h3>
+        <p>
+          انضم إلى أكبر منصة رقمية لإدارة وتوثيق سلالات الخيل العربية الأصيلة في المنطقة.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

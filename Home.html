@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>نظام الخيل العربية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      padding: 18px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      background: #7CDE4F;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #7CDE4F;
+      padding: 8px 20px;
+      border-radius: 25px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #333;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      padding: 60px 0;
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .hero-text {
+      width: 50%;
+    }
+
+    .hero-text span {
+      color: #7CDE4F;
+      font-weight: 600;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      margin: 12px 0;
+    }
+
+    .hero-text h1 span {
+      color: #7CDE4F;
+    }
+
+    .hero-text p {
+      line-height: 1.8;
+      margin-bottom: 15px;
+      color: #555;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .btn-white {
+      background: #ffffff;
+      border: 2px solid #ddd;
+      padding: 10px 22px;
+      border-radius: 25px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hero-image img {
+      width: 420px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* ===== FEATURES ===== */
+    .features {
+      background: #f8f8f8;
+      padding: 65px 0;
+      text-align: center;
+    }
+
+    .features h2 {
+      margin-bottom: 8px;
+    }
+
+    .features p {
+      color: #666;
+      margin-bottom: 35px;
+    }
+
+    .features-grid {
+      display: flex;
+      gap: 22px;
+    }
+
+    .feature {
+      background: #fff;
+      padding: 28px;
+      border-radius: 16px;
+      width: 33%;
+    }
+
+    /* ===== NEWS ===== */
+    .news {
+      padding: 70px 0;
+    }
+
+    .news-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .news-text {
+      width: 45%;
+    }
+
+    .news-text h2 {
+      margin-bottom: 12px;
+    }
+
+    .news-text p {
+      margin-bottom: 18px;
+      color: #555;
+    }
+
+    .news-image img {
+      width: 450px;
+      border-radius: 20px;
+    }
+
+    /* ===== ARTICLES ===== */
+    .articles {
+      padding: 65px 0;
+    }
+
+    .articles-grid {
+      display: flex;
+      gap: 22px;
+    }
+
+    .article {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      padding: 15px;
+      width: 33%;
+    }
+
+    .article img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #f8f8f8;
+      padding: 45px 0 20px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    footer a {
+      display: block;
+      color: #333;
+      text-decoration: none;
+      margin: 6px 0;
+    }
+
+    .copy {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    /* ===== HIGHLIGHT ===== */
+    .highlight {
+      color: #7CDE4F;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="container nav">
+    <div class="logo">نظام الخيل العربية</div>
+
+    <nav>
+      <a href="Home.html">الرئيسية</a>
+      <a href="auction.html">المزادات</a>
+      <a href="horse-profile.html">ملفات الخيل </a>
+      <a href="#">من نحن </a>
+      <a href="#">اتصل بنا</a>
+    </nav>
+
+    <div class="nav-buttons">
+  <a href="login.html">
+    <button class="btn-outline">تسجيل الدخول</button>
+  </a>
+
+  <a href="signup.html">
+    <button class="btn">انشاء حساب</button>
+  </a>
+  </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <span>مرحبا بك في</span>
+      <h1>إرث الخيل العربية<br><span>بمنظور متجدد</span></h1>
+      <p>
+        منصة رقمية متخصصة في بيع ومزاد الخيول العربية الأصيلة
+        مع نظام متكامل لإدارة البيانات والمزادات
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn-white">اعرف المزيد</button>
+        <button class="btn">استكشف السوق </button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="h1.jpg" alt="حصان عربي">
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="container">
+    <h2>الميزات الأساسية</h2>
+    <p>كل ما تحتاجه لإدارة ومتابعة الخيول العربية</p>
+
+    <div class="features-grid">
+      <div class="feature">
+        <h3>قاعدة بيانات الخيول</h3>
+        <p>إدارة بيانات الخيول وسجلاتها بشكل منظم</p>
+      </div>
+
+      <div class="feature">
+        <h3>مزادات إلكترونية</h3>
+        <p>نظام مزادات مباشر وسهل الاستخدام</p>
+      </div>
+
+      <div class="feature">
+        <h3>تسجيل وتتبع</h3>
+        <p>متابعة كاملة لجميع العمليات</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news">
+  <div class="container news-content">
+    <div class="news-text">
+        <span class="highlight">احدث الاخبار </span>
+        <h2>الأخبار والمقالات</h2>
+      <p>
+        تابع أحدث الأخبار والمقالات المتعلقة بالخيل العربية
+        وتحديثات المزادات
+      </p>
+      <button class="btn">اقرأ المزيد</button>
+    </div>
+
+    <div class="news-image">
+      <img src="hero5.jpg" alt="حصان">
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="articles">
+  <div class="container articles-grid">
+    <div class="article">
+      <img src="download (2).jpg">
+      <h4>أساسيات تربية الخيول</h4>
+      <p>دليل شامل للمربين</p>
+    </div>
+
+    <div class="article">
+      <img src="download (2).jpg">
+      <h4>تحليل سوق المزادات</h4>
+      <p>اتجاهات السوق الحالية</p>
+    </div>
+
+    <div class="article">
+      <img src="download (2).jpg">
+      <h4>أشهر السلالات</h4>
+      <p>تعرف على أبرز السلالات</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>نظام الخيل العربية</h3>
+      <p>منصة رقمية متخصصة في الخيول العربية</p>
+    </div>
+
+    <div>
+      <h4>روابط</h4>
+      <a href="#">الرئيسية</a>
+      <a href="#">المزادات</a>
+      <a href="#">الأخبار</a>
+    </div>
+
+    <div>
+      <h4>تواصل</h4>
+      <a href="#">اتصل بنا</a>
+      <a href="#">المقالات</a>
+    </div>
+
+    <div>
+      <button class="btn">ابدأ الآن</button>
+    </div>
+  </div>
+
+  <div class="copy">© 2026 جميع الحقوق محفوظة</div>
+</footer>
+
+</body>
+</html>

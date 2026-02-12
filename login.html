@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تسجيل الدخول</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:'Cairo',sans-serif;
+}
+
+body{
+  margin:0;
+  background:#f9faf7;
+  color:#1f2937;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+  background:#fff;
+  padding:16px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 1px 6px rgba(0,0,0,.05);
+}
+
+.nav-left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:700;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+  font-size:14px;
+}
+
+.login-btn{
+  background:#3cff00;
+  padding:8px 18px;
+  border-radius:8px;
+  font-weight:700;
+}
+
+/* ===== Page Layout ===== */
+.main{
+  display:flex;
+  justify-content:center;
+  gap:80px;
+  padding:60px 0;
+}
+
+/* ===== Image Section ===== */
+.image-box{
+  width:420px;
+  text-align:center;
+}
+
+.image-frame{
+  width:100%;
+  height:420px;
+  border-radius:28px;
+  overflow:hidden;
+  position:relative;
+  box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+.image-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.image-badge{
+  position:absolute;
+  top:16px;
+  right:16px;
+  background:#fff;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:12px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.image-box h2{
+  margin:20px 0 6px;
+  font-size:22px;
+}
+
+.image-box h2 span{
+  color:#22c55e;
+}
+
+.image-box p{
+  font-size:13px;
+  color:#6b7280;
+  line-height:1.7;
+}
+
+/* ===== Login Card ===== */
+.login-card{
+  width:420px;
+  background:#fff;
+  border-radius:28px;
+  padding:40px 35px;
+  box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.login-card h1{
+  margin:0 0 8px;
+  font-size:26px;
+}
+
+.login-card p{
+  margin:0 0 30px;
+  color:#6b7280;
+  font-size:14px;
+}
+
+.field{
+  margin-bottom:18px;
+}
+
+.field label{
+  font-size:13px;
+  display:block;
+  margin-bottom:6px;
+}
+
+.input{
+  width:100%;
+  padding:13px 18px;
+  border-radius:30px;
+  border:1px solid #e5e7eb;
+  outline:none;
+}
+
+.forgot{
+  font-size:12px;
+  color:#22c55e;
+  text-decoration:none;
+  float:left;
+  margin-top:6px;
+}
+
+.submit{
+  width:100%;
+  margin-top:25px;
+  background:#8be24f;
+  border:none;
+  padding:14px;
+  border-radius:30px;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.divider{
+  text-align:center;
+  margin:25px 0;
+  font-size:13px;
+  color:#6b7280;
+}
+
+.signup{
+  text-align:center;
+  font-size:13px;
+}
+
+.signup a{
+  color:#22c55e;
+  font-weight:700;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="nav-links">
+    <a href="login.html" class="login-btn">تسجيل الدخول</a>
+    <a href="breeders.html">المربيين</a>
+    <a href="auction.html">المزادات</a>
+    <a href="Home.html">الرئيسية</a>
+  </div>
+
+  <div class="nav-left">
+    نظام الخيل العربية
+    <img src="logo.jpg" width="28">
+  </div>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+  <!-- Image -->
+  <div class="image-box">
+    <div class="image-frame">
+      <img src="https://images.unsplash.com/photo-1553284965-fa61e9ad4795">
+      <div class="image-badge">● الأصالة العربية</div>
+    </div>
+
+    <h2>إرث الخيل العربية،<br><span>بمنظور متجدد.</span></h2>
+    <p>
+      منصة شاملة لإدارة وتداول والاحتفاظ بأجود سلالات الخيل في العالم.
+      انضم إلينا اليوم لتوثيق السلالات وتسهيل المزادات.
+    </p>
+  </div>
+
+  <!-- Login -->
+  <div class="login-card">
+    <h1>مرحبًا بعودتك</h1>
+    <p>يرجى إدخال بياناتك لتسجيل الدخول</p>
+
+    <div class="field">
+      <label>البريد الإلكتروني</label>
+      <input class="input" placeholder="name@example.com">
+    </div>
+
+    <div class="field">
+      <label>كلمة المرور</label>
+      <input type="password" class="input">
+      <a class="forgot-password" href="forgot-password.html">نسيت كلمة المرور؟</a>
+    </div>
+
+    <button class="submit">تسجيل الدخول</button>
+
+    <div class="divider">أو</div>
+
+    <div class="signup">
+      ليس لديك حساب؟ <a href="signup.html">إنشاء حساب جديد</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

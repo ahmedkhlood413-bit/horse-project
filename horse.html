@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>ملف النسب والسلالة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:'Cairo', sans-serif;
+}
+
+body{
+  background:#fafaf6;
+  color:#1f1f1f;
+}
+
+/* ===== Container ===== */
+.page{
+  max-width:1200px;
+  margin:40px auto;
+  padding:20px;
+}
+
+/* ===== Tabs ===== */
+.tabs{
+  display:flex;
+  gap:24px;
+  font-size:14px;
+  margin-bottom:25px;
+}
+.tabs span{
+  color:#888;
+  cursor:pointer;
+}
+.tabs .active{
+  color:#000;
+  border-bottom:2px solid #000;
+  padding-bottom:4px;
+}
+
+/* ===== Title ===== */
+.page h2{
+  font-size:22px;
+  margin-bottom:20px;
+}
+
+/* ===== Layout ===== */
+.main-grid{
+  display:grid;
+  grid-template-columns: 1fr 3fr;
+  gap:30px;
+}
+
+/* ===== Left column ===== */
+.left-column h4{
+  font-size:15px;
+  margin-bottom:15px;
+}
+
+.timeline{
+  font-size:13px;
+  color:#555;
+}
+.timeline div{
+  margin-bottom:14px;
+}
+.timeline span{
+  display:block;
+  font-size:12px;
+  color:#999;
+}
+
+/* Health box */
+.health-box{
+  background:#fff;
+  border-radius:14px;
+  padding:20px;
+  margin-top:25px;
+}
+.health-box ul{
+  list-style:none;
+  font-size:13px;
+}
+.health-box li{
+  margin-bottom:10px;
+  color:#444;
+}
+.health-box li::before{
+  content:"✔";
+  color:#6edc4f;
+  margin-left:6px;
+}
+
+/* ===== Center column ===== */
+.center-box{
+  background:#fff;
+  border-radius:20px;
+  padding:30px;
+}
+
+/* Pedigree */
+.pedigree{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.pedigree .center{
+  background:#ecfae8;
+  padding:18px 30px;
+  border-radius:14px;
+  font-weight:600;
+  color:#2d7f1f;
+}
+
+.parent{
+  background:#fff;
+  border-radius:14px;
+  padding:14px 18px;
+  width:180px;
+  font-size:13px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+.parent.blue{border-right:4px solid #5aa9ff;}
+.parent.pink{border-right:4px solid #ff7eb3;}
+
+.parent span{
+  font-size:12px;
+  color:#888;
+}
+
+/* ===== AI Analysis ===== */
+.ai-section{
+  margin-top:30px;
+}
+.ai-title{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:600;
+  margin-bottom:15px;
+}
+.ai-title::before{
+  content:"●";
+  color:#6edc4f;
+}
+
+.ai-cards{
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:20px;
+}
+
+.ai-card{
+  background:#fff;
+  border-radius:14px;
+  padding:18px;
+  text-align:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.ai-card h3{
+  color:#6edc4f;
+  font-size:22px;
+  margin-bottom:6px;
+}
+.ai-card span{
+  font-size:13px;
+  color:#777;
+}
+
+/* ===== Footer ===== */
+.footer{
+  margin-top:60px;
+  padding:40px 0;
+  border-top:1px solid #eee;
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:20px;
+  font-size:13px;
+  color:#555;
+}
+
+.footer h5{
+  margin-bottom:12px;
+}
+
+.subscribe input{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  margin-bottom:10px;
+}
+.subscribe button{
+  width:100%;
+  background:#6edc4f;
+  border:none;
+  padding:10px;
+  border-radius:10px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <span class="active">النسب والسلالة</span>
+    <span>تاريخ العرض</span>
+    <span>السجلات الصحية</span>
+    <span>تحليل الذكاء الاصطناعي</span>
+  </div>
+
+  <h2>شجرة النسب (3 أجيال)</h2>
+
+  <div class="main-grid">
+
+    <!-- Left -->
+    <div class="left-column">
+      <h4>أهم الإنجازات</h4>
+      <div class="timeline">
+        <div>
+          <span>2023</span>
+          بطل الدخول الذهبي
+        </div>
+        <div>
+          <span>2022</span>
+          المهر الذهبي للتنشين
+        </div>
+        <div>
+          <span>2021</span>
+          فائز باللفة
+        </div>
+      </div>
+
+      <div class="health-box">
+        <h4>الحالة الصحية</h4>
+        <ul>
+          <li>التطعيمات محدثة</li>
+          <li>تم فحصه من قبل الطبيب</li>
+          <li>خالٍ من مرض نقص المناعة</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Center -->
+    <div>
+      <div class="center-box">
+
+        <div class="pedigree">
+          <div class="parent blue">
+            الأب<br>
+            <strong>ملك الصحراء الخامس</strong><br>
+            <span>وريث النسب</span>
+          </div>
+
+          <div class="center">
+            أسطورة الشاهانية<br>
+            <span style="font-size:12px;">الموضوع</span>
+          </div>
+
+          <div class="parent pink">
+            الأم<br>
+            <strong>ليلى الجميل</strong><br>
+            <span>عائلة النشمي</span>
+          </div>
+        </div>
+
+        <div class="ai-section">
+          <div class="ai-title">تحليل المطابقة بالذكاء الاصطناعي</div>
+          <div class="ai-cards">
+            <div class="ai-card">
+              <h3>98</h3>
+              <span>الحركة</span>
+            </div>
+            <div class="ai-card">
+              <h3>92</h3>
+              <span>الجسم وخط الظهر</span>
+            </div>
+            <div class="ai-card">
+              <h3>96</h3>
+              <span>الرأس والرقبة</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="subscribe">
+      <h5>اشترك في النشرة</h5>
+      <input type="email" placeholder="بريدك الإلكتروني">
+      <button>اشترك</button>
+    </div>
+
+    <div>
+      <h5>الدعم</h5>
+      مركز المساعدة<br>
+      شروط الاستخدام<br>
+      سياسة الخصوصية
+    </div>
+
+    <div>
+      <h5>روابط سريعة</h5>
+      عن المنصة<br>
+      المزادات<br>
+      اتصل بنا
+    </div>
+
+    <div>
+      <h5>نظام الخيل العربية</h5>
+      منصة متكاملة لإدارة وتجارة الخيل
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

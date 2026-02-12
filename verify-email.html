@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تحقق من بريدك الإلكتروني</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f9faf7;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background: #fff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+}
+
+.login-btn {
+  background: #3cff00;
+  padding: 6px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000;
+}
+
+/* ===== Card ===== */
+.page {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.card {
+  background: #fff;
+  width: 420px;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== Header Image (IMG) ===== */
+.card-header {
+  position: relative;
+  height: 160px;
+  overflow: hidden;
+}
+
+.header-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.icon-circle {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 56px;
+  background: #3cff00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid #fff;
+}
+
+.icon-circle span {
+  font-size: 22px;
+}
+
+/* ===== Body ===== */
+.card-body {
+  padding: 50px 30px 30px;
+}
+
+.card-body h2 {
+  margin-bottom: 10px;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #555;
+}
+
+.info-box {
+  margin: 20px 0;
+  background: #eaffea;
+  padding: 10px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+.verify-btn {
+  width: 100%;
+  background: #3cff00;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.back-login {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #3cff00;
+  text-decoration: none;
+}
+
+.card-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #eee;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.change-email {
+  color: #3cff00;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.footer-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.footer-note {
+  font-size: 11px;   /* أصغر من الأساسي */
+  color: #777;
+  margin-top: 4px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="nav-right">
+    <img src="logo.jpg" width="28">
+    نظام الخيل العربية
+  </div>
+
+  <div class="nav-links">
+    <a href="Home.html">الرئيسية</a>
+    <a href="auction.html">المزادات</a>
+    <a href="breeders.html">المربيين</a>
+    <a href="login.html" class="login-btn">تسجيل الدخول</a>
+  </div>
+</div>
+
+<!-- Page -->
+<div class="page">
+  <div class="card">
+
+    <div class="card-header">
+      <img src="h1.jpg" class="header-img">
+      <div class="icon-circle">
+        <span>✉️</span>
+      </div>
+    </div>
+
+    <div class="card-body">
+      <h2>تحقق من بريدك الإلكتروني</h2>
+      <p>
+        أرسلنا رابط التحقق إلى<br>
+        <strong id="userEmail">ahmed@example.com</strong>
+      </p>
+
+      <div class="info-box">
+        إذا لم تجد البريد، تحقق من الرسائل غير المرغوب فيها
+      </div>
+
+      <button class="verify-btn" onclick="resendEmail()">
+        إعادة إرسال بريد التحقق
+      </button>
+
+      <a href="login.html" class="back-login">
+        → العودة إلى تسجيل الدخول
+      </a>
+    </div>
+
+    <div class="card-footer">
+  <div>
+    <div>عنوان البريد الالكتروني خاطئ؟</div>
+    <div class="footer-note">
+      قم بتحديث عنوانك لاسنلام الرابط
+    </div>
+  </div>
+
+  <span class="change-email" onclick="changeEmail()">تغيير البريد الالكتروني ←</span>
+  </div>
+  </div>
+</div>
+
+<script>
+function resendEmail() {
+  alert("تم إعادة إرسال بريد التحقق ✅");
+}
+
+function changeEmail() {
+  const newEmail = prompt("أدخل البريد الجديد:");
+  if (newEmail) {
+    document.getElementById("userEmail").innerText = newEmail;
+  }
+}
+</script>
+
+</body>
+</html>

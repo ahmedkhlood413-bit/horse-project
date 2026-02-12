@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>رمز التحقق</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma;
+  background: #f9faf7;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background: #fff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.login-btn {
+  background: #3cff00;
+  padding: 6px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000;
+}
+
+/* ===== Card ===== */
+.verify-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.verify-card {
+  background: #fff;
+  width: 420px;
+  padding: 40px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  border-top: 6px solid #3cff00;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  border-radius: 50%;
+  background: #eaffea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.verify-card h2 {
+  margin: 20px 0 10px;
+}
+
+.verify-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== OTP ===== */
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.otp-inputs input {
+  width: 42px;
+  height: 42px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.otp-inputs input:focus {
+  border-color: #3cff00;
+  outline: none;
+}
+
+/* ===== Button ===== */
+.confirm-btn {
+  width: 100%;
+  background: #3cff00;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.resend {
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.resend span {
+  cursor: pointer;
+  text-decoration: underline;
+  color: #3cff00; /* اللون الأخضر */
+}
+
+.back-login {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #3cff00; /* اللون الأخضر */
+  text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="nav-right">
+    <img src="logo.jpg" width="28">
+    نظام الخيل العربية
+  </div>
+
+  <div class="nav-links">
+    <a href="Home.html">الرئيسية</a>
+    <a href="auction.html">المزادات</a>
+    <a href="breeders.html">المربيين</a>
+    <a href="login.html" class="login-btn">تسجيل الدخول</a>
+  </div>
+</div>
+
+<!-- Verification Card -->
+<div class="verify-container">
+  <div class="verify-card">
+
+    <div class="icon">✉️</div>
+
+    <h2>تحقق من بريدك الوارد</h2>
+    <p>
+      أرسلنا رمزًا إلى <strong>ahmed@example.com</strong><br>
+      يرجى إدخاله أدناه لتأكيد حسابك
+    </p>
+
+    <div class="otp-inputs">
+      <input maxlength="1">
+      <input maxlength="1">
+      <input maxlength="1">
+      <input maxlength="1">
+      <input maxlength="1">
+      <input maxlength="1">
+    </div>
+
+    <!-- زرار مش فورم -->
+    <button class="confirm-btn" onclick="verifyCode()">
+      تأكيد الحساب
+    </button>
+
+    <div class="resend">
+      لم يصلك الرمز؟
+      <span onclick="resendCode()">إعادة الإرسال</span>
+    </div>
+
+    <a href="login.html" class="back-login">
+     → العودة إلى تسجيل الدخول 
+    </a>
+
+  </div>
+</div>
+
+<script>
+/* OTP auto move */
+const inputs = document.querySelectorAll('.otp-inputs input');
+
+inputs.forEach((input, index) => {
+  input.addEventListener('input', () => {
+    if (input.value && index < inputs.length - 1) {
+      inputs[index + 1].focus();
+    }
+  });
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === "Backspace" && !input.value && index > 0) {
+      inputs[index - 1].focus();
+    }
+  });
+});
+
+/* زرار التأكيد */
+function verifyCode() {
+  let code = "";
+  inputs.forEach(input => code += input.value);
+
+  if (code.length < 6) {
+    alert("من فضلك أدخل رمز التحقق كامل");
+    return;
+  }
+
+  // هنا الربط الحقيقي بعدين
+  alert("تم التحقق بنجاح ✅");
+  // مثال انتقال
+  // window.location.href = "reset-password.html";
+}
+
+/* إعادة الإرسال */
+function resendCode() {
+  alert("تم إعادة إرسال رمز التحقق 📩");
+}
+</script>
+
+</body>
+</html>

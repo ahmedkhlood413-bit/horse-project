@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>ملف الحصان</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:'Cairo',sans-serif;
+}
+
+body{
+  background:#fafaf7;
+  color:#1f2937;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  width:100%;
+  padding:18px 70px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  font-size:14px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#1f2937;
+}
+
+.logo{
+  font-weight:700;
+  font-size:15px;
+}
+
+/* ================= WRAPPER ================= */
+.wrapper{
+  max-width:1400px;
+  margin:auto;
+  padding:40px 70px;
+}
+
+/* ================= TOP SECTION ================= */
+.top-section{
+  display:flex;
+  gap:60px;
+}
+
+/* LEFT IMAGES */
+.images{
+  width:50%;
+}
+
+.main-img img{
+  width:100%;
+  border-radius:28px;
+  margin-bottom:18px;
+}
+
+.gallery{
+  display:flex;
+  gap:14px;
+}
+
+.gallery img,
+.more{
+  width:90px;
+  height:90px;
+  border-radius:14px;
+  object-fit:cover;
+}
+
+.more{
+  background:#e5efe5;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+}
+
+/* RIGHT INFO */
+.info{
+  width:50%;
+}
+
+.info h1{
+  font-size:30px;
+  margin-bottom:6px;
+}
+
+.subtitle{
+  color:#6b7280;
+  margin-bottom:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  margin-bottom:25px;
+}
+
+.card{
+  background:#fff;
+  padding:18px;
+  border-radius:16px;
+}
+
+.card span{
+  display:block;
+  font-size:12px;
+  color:#6b7280;
+  margin-bottom:6px;
+}
+
+/* OWNER */
+.owner{
+  background:#fff;
+  border-radius:16px;
+  padding:18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+
+.owner small{
+  color:#6b7280;
+  font-size:12px;
+}
+
+.owner a{
+  color:#6edc4f;
+  font-size:13px;
+  text-decoration:none;
+}
+
+/* BUTTONS */
+.actions{
+  display:flex;
+  gap:18px;
+}
+
+.primary{
+  flex:1;
+  background:#8df04f;
+  border:none;
+  padding:16px;
+  border-radius:16px;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.secondary{
+  flex:1;
+  background:#fff;
+  border:1px solid #e5e7eb;
+  padding:16px;
+  border-radius:16px;
+  cursor:pointer;
+}
+
+/* ================= TABS ================= */
+.tabs{
+  margin-top:70px;
+  display:flex;
+  gap:35px;
+  font-size:14px;
+}
+
+.tabs span{
+  color:#999;
+}
+
+.tabs .active{
+  color:#000;
+  border-bottom:2px solid #000;
+  padding-bottom:6px;
+}
+
+/* ================= BOTTOM SECTION ================= */
+.bottom-section{
+  margin-top:35px;
+  display:grid;
+  grid-template-columns:1.1fr 3fr;
+  gap:40px;
+}
+
+/* LEFT COLUMN */
+.left-col h4{
+  margin-bottom:18px;
+}
+
+.achievements div{
+  margin-bottom:14px;
+  font-size:14px;
+}
+
+.achievements span{
+  display:block;
+  font-size:12px;
+  color:#9ca3af;
+}
+
+.health{
+  background:#fff;
+  padding:22px;
+  border-radius:18px;
+  margin-top:30px;
+}
+
+.health li{
+  list-style:none;
+  margin-bottom:12px;
+}
+
+.health li::before{
+  content:"✔ ";
+  color:#6edc4f;
+}
+
+/* CENTER */
+.center-col{
+  background:#fff;
+  border-radius:26px;
+  padding:35px;
+}
+
+/* PEDIGREE */
+.pedigree{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.parent{
+  width:200px;
+  background:#fff;
+  border-radius:16px;
+  padding:16px;
+  font-size:14px;
+  box-shadow:0 6px 20px rgba(0,0,0,.05);
+}
+
+.parent.blue{border-right:4px solid #60a5fa;}
+.parent.pink{border-right:4px solid #f472b6;}
+
+.center-horse{
+  background:#ecfae8;
+  padding:22px 40px;
+  border-radius:18px;
+  color:#2d7f1f;
+  font-weight:600;
+}
+
+/* AI */
+.ai{
+  margin-top:35px;
+}
+
+.ai-title{
+  font-weight:600;
+  margin-bottom:18px;
+}
+
+.ai-cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.ai-card{
+  background:#fff;
+  padding:22px;
+  border-radius:18px;
+  text-align:center;
+}
+
+.ai-card h3{
+  font-size:24px;
+  color:#6edc4f;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+  .top-section,.bottom-section{
+    grid-template-columns:1fr;
+    flex-direction:column;
+  }
+  .images,.info{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="nav-links">
+    <a href="#">الرئيسية</a>
+    <a href="#">ملفات الخيل</a>
+    <a href="#">المزادات</a>
+    <a href="#">من نحن</a>
+  </div>
+  <div class="logo">نظام الخيل العربية</div>
+</div>
+
+<div class="wrapper">
+
+  <!-- TOP -->
+  <div class="top-section">
+    <div class="images">
+      <div class="main-img">
+        <img src="horse1.jpeg">
+      </div>
+      <div class="gallery">
+        <img src="horse1.jpeg">
+        <img src="horse1.jpeg">
+        <img src="horse1.jpeg">
+        <img src="horse1.jpeg">
+        <div class="more">+4 more</div>
+      </div>
+    </div>
+
+    <div class="info">
+      <h1>أسطورة الشحانية</h1>
+      <p class="subtitle">فحل عربي أصيل</p>
+
+      <div class="grid">
+        <div class="card"><span>السلالة</span>صقلاوي</div>
+        <div class="card"><span>رقم الشريحة</span>AHS-2021-984</div>
+        <div class="card"><span>اللون</span>أشقر</div>
+        <div class="card"><span>تاريخ الميلاد</span>مارس 2018</div>
+      </div>
+
+      <div class="owner">
+        <div>
+          <small>المالك الحالي</small><br>
+          اسطبلات الدوحة الملكية
+        </div>
+        <a href="#">عرض الملف</a>
+      </div>
+
+      <div class="actions">
+        <button class="primary">📩 تواصل مع المالك</button>
+        <button class="secondary">👁 إضافة للمشاهدة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <span class="active">النسب والسلالة</span>
+    <span>السجلات الصحية</span>
+    <span>تحليل الذكاء الاصطناعي</span>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="bottom-section">
+
+    <div class="left-col">
+      <h4>أهم الإنجازات</h4>
+      <div class="achievements">
+        <div><span>2023</span>بطل الدخول الذهبي</div>
+        <div><span>2022</span>المهر الذهبي</div>
+      </div>
+
+      <div class="health">
+        <h4>الحالة الصحية</h4>
+        <ul>
+          <li>التطعيمات محدثة</li>
+          <li>تم الفحص الطبي</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="center-col">
+      <div class="pedigree">
+        <div class="parent blue">الأب<br><b>ملك الصحراء</b></div>
+        <div class="center-horse">أسطورة الشحانية</div>
+        <div class="parent pink">الأم<br><b>ليلى الجميل</b></div>
+      </div>
+
+      <div class="ai">
+        <div class="ai-title">تحليل الذكاء الاصطناعي</div>
+        <div class="ai-cards">
+          <div class="ai-card"><h3>98</h3>الحركة</div>
+          <div class="ai-card"><h3>92</h3>الظهر</div>
+          <div class="ai-card"><h3>96</h3>الرأس</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>ملف الحصان - تاريخ العرض</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body{
+  margin:0;
+  background:#faf9f6;
+  color:#222;
+}
+
+/* ===== Container ===== */
+.container{
+  width:90%;
+  margin:auto;
+  padding:30px 0 60px;
+}
+
+/* ===== Section Title ===== */
+.section-title{
+  font-size:22px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+/* ===============================
+   HORSE PROFILE CARD
+================================ */
+.horse-card{
+  background:#fff;
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:30px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.horse-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.horse-name{
+  font-size:20px;
+  font-weight:700;
+}
+
+.badge{
+  background:#e8f7df;
+  color:#3aaa35;
+  padding:5px 14px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:600;
+}
+
+.horse-info{
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:15px;
+}
+
+.info-box{
+  background:#f6f7f8;
+  border-radius:12px;
+  padding:15px;
+  text-align:center;
+}
+
+.info-box span{
+  display:block;
+  font-size:13px;
+  color:#777;
+}
+
+.info-box strong{
+  font-size:16px;
+  margin-top:5px;
+  display:block;
+}
+
+/* ===============================
+   SHOW HISTORY
+================================ */
+.show-card{
+  background:#fff;
+  border-radius:18px;
+  padding:22px;
+  margin-bottom:18px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.04);
+}
+
+.show-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.year{
+  font-size:14px;
+  color:#888;
+}
+
+.show-title{
+  font-weight:700;
+  font-size:16px;
+}
+
+.show-place{
+  font-size:14px;
+  color:#666;
+  margin-top:4px;
+}
+
+/* score */
+.score-box{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.score{
+  font-size:18px;
+  font-weight:700;
+}
+
+.result{
+  background:#f6f7f8;
+  padding:6px 14px;
+  border-radius:16px;
+  font-size:13px;
+  font-weight:600;
+}
+
+.gold{
+  color:#d4a100;
+}
+
+.green{
+  color:#2faa50;
+}
+
+/* detailed scores */
+.details{
+  display:grid;
+  grid-template-columns: repeat(5,1fr);
+  gap:10px;
+  margin-top:18px;
+}
+
+.detail{
+  background:#f6f7f8;
+  border-radius:10px;
+  padding:10px;
+  text-align:center;
+  font-size:13px;
+}
+
+.detail strong{
+  display:block;
+  margin-top:4px;
+  font-size:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- ================= HORSE PROFILE ================= -->
+  <div class="section-title">ملف الحصان</div>
+
+  <div class="horse-card">
+    <div class="horse-top">
+      <div class="horse-name">الخيل العربي الأصيل</div>
+      <div class="badge">سلالة نقية</div>
+    </div>
+
+    <div class="horse-info">
+      <div class="info-box">
+        <span>العمر</span>
+        <strong>5 سنوات</strong>
+      </div>
+      <div class="info-box">
+        <span>اللون</span>
+        <strong>أشهب</strong>
+      </div>
+      <div class="info-box">
+        <span>الأب</span>
+        <strong>فيصل</strong>
+      </div>
+      <div class="info-box">
+        <span>الأم</span>
+        <strong>ليان</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SHOW HISTORY ================= -->
+  <div class="section-title">تاريخ العرض والمسابقات</div>
+
+  <!-- CARD 1 -->
+  <div class="show-card">
+    <div class="show-header">
+      <div>
+        <div class="show-title">بطولة العالم لجمال الخيل العربية الأصيلة - باريس</div>
+        <div class="show-place">صالون دو شوفال · باريس · فرنسا</div>
+      </div>
+
+      <div class="score-box">
+        <div class="score">93.5</div>
+        <div class="result gold">الميدالية الذهبية</div>
+      </div>
+    </div>
+
+    <div class="year">2023</div>
+
+    <div class="details">
+      <div class="detail">النوع<strong>20.0</strong></div>
+      <div class="detail">الرأس والرقبة<strong>19.5</strong></div>
+      <div class="detail">الجسم<strong>18.5</strong></div>
+      <div class="detail">الأرجل<strong>16.0</strong></div>
+      <div class="detail">الحركة<strong>19.5</strong></div>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="show-card">
+    <div class="show-header">
+      <div>
+        <div class="show-title">مهرجان الشارقة الدولي للجواد العربي</div>
+        <div class="show-place">نادي الشارقة للفروسية والسباق</div>
+      </div>
+
+      <div class="score-box">
+        <div class="score">91.8</div>
+        <div class="result">المركز الفضي</div>
+      </div>
+    </div>
+
+    <div class="year">2022</div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="show-card">
+    <div class="show-header">
+      <div>
+        <div class="show-title">بطولة دبي الدولية للجواد العربي</div>
+        <div class="show-place">مركز دبي التجاري العالمي</div>
+      </div>
+
+      <div class="score-box">
+        <div class="score">92.0</div>
+        <div class="result green">فائز بالفئة</div>
+      </div>
+    </div>
+
+    <div class="year">2021</div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="show-card">
+    <div class="show-header">
+      <div>
+        <div class="show-title">عرض الخالدية - فئة الأمهار عمر سنة</div>
+        <div class="show-place">مزرعة الخالدية</div>
+      </div>
+
+      <div class="score-box">
+        <div class="score">90.2</div>
+        <div class="result">المركز الثالث</div>
+      </div>
+    </div>
+
+    <div class="year">2019</div>
+  </div>
+
+</div>
+
+</body>
+</html>
